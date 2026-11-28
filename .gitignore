@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+venv/
+vault.enc
+*.enc
+cost-log.json
